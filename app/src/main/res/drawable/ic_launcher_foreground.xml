@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Robot de Android (silueta blanca) -->
+
+    <!-- Antenas -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,38 L39,26" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M64,38 L69,26" />
+
+    <!-- Cabeza (media cupula) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,54 A20,20 0 0 1 74,54 Z" />
+
+    <!-- Ojos -->
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M46,44 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M62,44 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+
+    <!-- Cuerpo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,56 h44 v28 a4,4 0 0 1 -4,4 h-36 a4,4 0 0 1 -4,-4 z" />
+
+    <!-- Brazos -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,58 h6 v20 a3,3 0 0 1 -6,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,58 h6 v20 a3,3 0 1 1 -6,0 z" />
+
+    <!-- Piernas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,88 h7 v10 a3.5,3.5 0 1 1 -7,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,88 h7 v10 a3.5,3.5 0 1 1 -7,0 z" />
+
+</vector>
